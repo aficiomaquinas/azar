@@ -2,3 +2,4 @@
 Cargo.lock.orig
 *.swp
 .kilo/
+.offline-markdown-preview

@@ -7,6 +7,7 @@
 ![Crates.io](https://img.shields.io/crates/v/azar)
 [![Latest release](https://img.shields.io/github/v/release/aficiomaquinas/azar)](https://github.com/aficiomaquinas/azar/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Crates.io Downloads (latest version)](https://img.shields.io/crates/dv/azar)
 
 **Cryptographically random, human-safe identifiers & secrets.**
 
